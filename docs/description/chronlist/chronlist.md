@@ -2,7 +2,7 @@
 layout: default
 title: Chronological list
 parent: Description
-nav_order: 2
+nav_order: 
 has_children: true
 permalink: /docs/description/chronlist
 ---
