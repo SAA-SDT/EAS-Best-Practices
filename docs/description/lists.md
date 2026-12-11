@@ -10,7 +10,7 @@ permalink: /docs/description/lists
 {: .no_toc }
 
 **Schema:** 
-EAC-CPF 3, EAS
+EAC-CPF 3.0.0, EAS
 
 **Context:** 
 Using lists in the context of narrative descriptions to structure information
@@ -29,7 +29,7 @@ Using lists in the context of narrative descriptions to structure information
 A chronological list within `<narrativeEvent>`
 
 EAS
-```
+```xml
 <biogHist>
     <narrativeEvent>
         <date standardDate="1850?" certainty="uncertain" calendar="gregorian" era="ce">c.1850</date>
@@ -55,7 +55,7 @@ EAS
 A formatted list using `<formattingExtension>` within `<biogHist>`
 
 EAS
-```
+```xml
 <biogHist>
     <formattingExtension>
        <xhtml:div>
@@ -82,7 +82,7 @@ EAS
 A formatted list using `<formattingExtension>` within `<structureOrGenealogy>`
 
 EAC-CPF
-```
+```xml
 <structureOrGenealogy>
     <formattingExtension>
        <xhtml:div>
@@ -106,7 +106,7 @@ EAC-CPF
 A multi-level formatted list using `<formattingExtension>` within `<structureOrGenealogy>`
 
 EAC-CPF
-```
+```xml
 <structureOrGenealogy>
   <formattingExtension>
     <xhtml:div>

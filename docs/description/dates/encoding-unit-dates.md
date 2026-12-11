@@ -44,7 +44,7 @@ When used as children of `<unitDate>`, `<date>`, `<dateRange>` and `<dateSet>` a
 
 **Example:** 
 A single date encoded using `<date>`
-```
+```xml
 <identificationData>
   <unitDate>
     <date certainty="circa" standardDate="1973">circa 1973</date>
@@ -54,7 +54,7 @@ A single date encoded using `<date>`
 
 **Example:** 
 A date range encoded using `<dateRange>` alongside a free-text statement in `<textualDate>`
-```
+```xml
 <identificationData>
   <unitDate>
     <dateRange>

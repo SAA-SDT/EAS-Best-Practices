@@ -18,7 +18,7 @@ To reference external sources for the contents of the EAC-CPF instance, encode t
 
 `<reference>` is an optional child element of `<abstract>`, `<chronItem>`, `<chronItemSet>`, `<event>`, `<eventDescription>`, `<item>`, and `<p>` where it is used to reference any external resources that provide additional context to the contents of that element.
 
-`<reference>` can include an @href attribute to point to a specific address for a remote resource. 
+`<reference>` can include an `@href` attribute to point to a specific address for a remote resource. 
 
 **Examples**  
 ```xml

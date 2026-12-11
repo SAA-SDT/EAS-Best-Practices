@@ -50,7 +50,7 @@ Names might exist in different languages and each variation or type of a name mi
 
 ## Example 1: The title of a record resource that exists in two official languages. 
 The attribute `@languageOfElement` is used to distinguish between both language versions.
-```
+```xml
 <c>
   <identificationData>
     <unitTitle languageOfElement="ger">Schweizerische Fernsehsendungen über den Empfangsstaat</unitTitle>
@@ -65,7 +65,7 @@ The attribute `@languageOfElement` is used to distinguish between both language 
 The attribute `@localType` is used to distinguish between the different types of titles with the values used in the attribute having been declared in `<localTypeDeclaration>` under `<control>`, which is referenced in each `<title>` element. 
 
 The example has been adapted from the EADiva entries on the EAD3 elements `<titlestmt>`[(https://eadiva.com/titlestmt/)](https://eadiva.com/titlestmt/) and `<seriesstmt>` [(https://eadiva.com/seriesstmt/)](https://eadiva.com/seriesstmt/) originally created by Ruth Kitchin Tillman.
-```
+```xml
 <control>
   ...
   <localTypeDeclaration id="titles">
@@ -91,7 +91,7 @@ The example has been adapted from the EADiva entries on the EAD3 elements `<titl
 
 ## Example 3: The name of an agent provided in several languages. 
 The attribute `@languageOfElement` is used to distinguish between the different language versions, while the attribute `@localType` is used to distinguish between, in this case, the name in the agent’s native language and authorized as well as alternative translations of the name. The values used in `@localType` have been declared in `<localTypeDeclaration>` under `<control>`, which is referenced in each `<label>` element.
-```
+```xml
 <control languageEncoding="iso639-1">
   ...
   <localTypeDeclaration id="names">

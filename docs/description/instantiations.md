@@ -40,7 +40,7 @@ Blue lines indicate the relationship between the record and its instantiations, 
 **Example:**
 The example encodes the information illustrated in the image and described in the paragraphs below. 
 
-```
+```xml
 <control audience="external" audienceEncoding="EASList" countryEncoding="iso3166-2" dateEncoding="iso8601" formAvailableTypeEncoding="EASList" languageEncoding="iso639-1" maintenanceStatus="revised" maintenanceStatusEncoding="EASList">
 [...]
     <localTypeDeclaration id="archDesc">

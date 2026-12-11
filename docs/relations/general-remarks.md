@@ -29,7 +29,7 @@ All components have in common that values can be expressed as literals. It is, h
 
 **Examples** 
 
-@targetType
+`@targetType`
 
 Use to identify the type of related entity from value list: _agent, corporateBody, family, function, person, resource_
 

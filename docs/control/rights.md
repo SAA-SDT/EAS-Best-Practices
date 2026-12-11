@@ -34,7 +34,7 @@ See also the Best Practices Guide chapter on [internal references](https://saa-s
 **Example**
 A rights declaration that applies to the whole of an EAD instance:
 <!-- Use codeblock below to include encoded content. You may add multiple code blocks if necessary -->
-```
+```xml
 <control>
   <rightsDeclaration>
     <reference href="https://creativecommons.org/publicdomain/zero/1.0/">Creative Commons CC0 1.0 Universal (CC0 1.0) Public Domain Dedication</reference> 
@@ -49,7 +49,7 @@ A rights declaration that applies to the whole of an EAD instance:
 **Example**
 A rights declaration that applies to the content of a specific `<biogHist>` element: 
 <!-- Use codeblock below to include encoded content. You may add multiple code blocks if necessary -->
-```
+```xml
 <control>
   <rightsDeclaration id="rightsstatement2" target="biog1984">
     <reference href="https://creativecommons.org/licenses/by-nc-nd/4.0/">
@@ -66,7 +66,7 @@ A rights declaration that applies to the content of a specific `<biogHist>` elem
 **Example**
 The reciprocal cross-reference from the `<biogHist>` element to the rights declaration:
 <!-- Use codeblock below to include encoded content. You may add multiple code blocks if necessary -->
-```
+```xml
 <archDesc>
   <biogHist id="biog1984" target="rightsstatement2">
     ...

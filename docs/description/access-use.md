@@ -58,7 +58,7 @@ The other child elements available within `<useConditions>` are `<abstract>` (fo
 
 **Example**
 An access condition that applies to a specific instantiation of a record:  
-```
+```xml
 <formAvailable>
   <accessConditions>
     <abstract>Unavailable due to mold damage. Use digital surrogate. </abstract>
@@ -68,7 +68,7 @@ An access condition that applies to a specific instantiation of a record:
 
 **Example**
 An access condition that applies during a specified time period: 
-```
+```xml
 <c>
   <accessConditions>
     <abstract>Closed to public access.</abstract> 
@@ -83,7 +83,7 @@ An access condition that applies during a specified time period:
 
 **Example**
 A use condition containing information about copyright and permissions for reuse:
-```
+```xml
 <c>
   <useConditions>
     <abstract>Copyright owner's permission required.</abstract>
