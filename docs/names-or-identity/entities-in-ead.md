@@ -10,7 +10,7 @@ permalink: /docs/names-or-identity/entities-in-ead
 This includes entities that are primarily described in EAD, i.e. record resources (collections, series, files, items, etc.) as well as their instantiations. It also includes entities that are named in EAD as being related to the record resources, but would be described in the sibling standards EAC-CPF (for agents) or EAC-F (for functions).
 
 **Schema:**
-EAD 4.0 (for `<unitTitle>` and `<title>`); Shared (for `<label>`)
+EAD 4.0 (for `<unitTitle>` and `<title>`); EAS (for `<label>`)
 
 **Context:**
 Encoding the names of record resources and related entities
