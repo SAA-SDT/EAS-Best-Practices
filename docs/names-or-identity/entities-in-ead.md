@@ -47,7 +47,7 @@ The attribute `@languageOfElement` is used to distinguish between both language 
 ### The title of a finding aid along with a subtitle and a series publication title. 
 The attribute `@localType` is used to distinguish between the different types of titles with the values used in the attribute having been declared in `<localTypeDeclaration>` under `<control>`, which is referenced in each `<title>` element. 
 
-The example has been adapted from the EADiva entries on the EAD3 elements `<titlestmt>`(https://eadiva.com/titlestmt/) and `<seriesstmt>` (https://eadiva.com/seriesstmt/) originally created by Ruth Kitchin Tillman.
+The example has been adapted from the EADiva entries on the EAD3 elements `<titlestmt>`[(https://eadiva.com/titlestmt/)](https://eadiva.com/titlestmt/) and `<seriesstmt>` [(https://eadiva.com/seriesstmt/)](https://eadiva.com/seriesstmt/) originally created by Ruth Kitchin Tillman.
 ```
 <control>
   ...
