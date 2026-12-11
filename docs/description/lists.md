@@ -7,6 +7,7 @@ permalink: /docs/description/lists
 ---
 
 # Lists as part of narrative description
+{: .no_toc }
 
 **Schema:** 
 EAC-CPF 3, EAS
@@ -17,13 +18,14 @@ Using lists in the context of narrative descriptions to structure information
 **Description:** Narrative elements—as in Example 1— enable the creation of chronological lists using repeated `<narrativeEvent>` elements. In other narrative elements—as in Examples 2 and 3—the encoder may either use `<p>` elements defined within the current EAS schema or `<formattingExtension>` to wrap XHTML content. `<formattingExtension>` provides the option to embed external namespaces directly within the source file when complex formatting is required. It should preferably be used for embedding XHTML data. Please see the `<formattingExtension>` page regarding use. Example 4 shows an encoded multi-level list with `<formattingExtension>`.
 
 ## Examples
-- [Example 1: Chronological list used in a biographical/historical note](#example-1)
-- [Example 2: Formatted list used in a biographical/historical note](#example-2)
-- [Example 3: Formatted list used in a structure or genealogy note](#example-3)
-- [Example 4: Multi-level formatted list used in a structure or genealogy note](#example-4)
+{: .no_toc .text-delta }
 
+1. TOC
+{:toc}
 
-### Example 1
+* * *
+
+## Example 1: Chronological list used in a biographical/historical note
 A chronological list within `<narrativeEvent>`
 
 EAS
@@ -47,7 +49,9 @@ EAS
 </biogHist>
 ```
 
-### Example 2
+* * *
+
+## Example 2: Formatted list used in a biographical/historical note
 A formatted list using `<formattingExtension>` within `<biogHist>`
 
 EAS
@@ -72,7 +76,9 @@ EAS
 </biogHist>
 ```
 
-### Example 3
+* * *
+
+## Example 3: Formatted list used in a structure or genealogy note
 A formatted list using `<formattingExtension>` within `<structureOrGenealogy>`
 
 EAC-CPF
@@ -94,7 +100,9 @@ EAC-CPF
 </structureOrGenealogy>
 ```
 
-### Example 4
+* * *
+
+## Example 4: Multi-level formatted list used in a structure or genealogy note
 A multi-level formatted list using `<formattingExtension>` within `<structureOrGenealogy>`
 
 EAC-CPF
